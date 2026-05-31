@@ -117,24 +117,25 @@ export default async function handler(
       }
     }
 
-    // ── Notification email ────────────────────────────────────────────────
-    if (process.env.SENDGRID_API_KEY) {
-      const sgMail = await import('@sendgrid/mail');
-      sgMail.default.setApiKey(process.env.SENDGRID_API_KEY);
-
-      await sgMail.default.send({
-        to: process.env.INTERNAL_NOTIFICATION_EMAIL || 'team@arthavex.com',
-        from: process.env.FROM_EMAIL || 'hello@arthavex.com',
-        subject: `[${bookingId}] Consultation Booking: ${body.name} @ ${body.preferredDate} ${body.preferredTime}`,
-        html: `
-          <h2>New Consultation Booking — ${bookingId}</h2>
-          <p><b>Name:</b> ${body.name}</p>
-          <p><b>Email:</b> ${body.email}</p>
-          <p><b>Company:</b> ${body.company || 'Not provided'}</p>
-          <p><b>Date:</b> ${body.preferredDate}</p>
-          <p><b>Time:</b> ${body.preferredTime} (${body.timezone || 'UTC'})</p>
-          <p><b>Topic:</b> ${body.topic}</p>
-        `,
+    // ── Notification email via Resend (plain fetch, no package needed) ──────
+    if (process.env.RESEND_API_KEY) {
+      await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          from: process.env.FROM_EMAIL || 'hello@arthavex.com',
+          to: process.env.INTERNAL_NOTIFICATION_EMAIL || 'team@arthavex.com',
+          subject: `[${bookingId}] Consultation Booking: ${body.name} @ ${body.preferredDate} ${body.preferredTime}`,
+          html: `
+            <h2>New Consultation Booking — ${bookingId}</h2>
+            <p><b>Name:</b> ${body.name}</p>
+            <p><b>Email:</b> ${body.email}</p>
+            <p><b>Company:</b> ${body.company || 'Not provided'}</p>
+            <p><b>Date:</b> ${body.preferredDate}</p>
+            <p><b>Time:</b> ${body.preferredTime} (${body.timezone || 'UTC'})</p>
+            <p><b>Topic:</b> ${body.topic}</p>
+          `,
+        }),
       });
     }
 

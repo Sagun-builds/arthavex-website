@@ -63,10 +63,10 @@ export default async function handler(
   const ticketId = `AX-${Date.now().toString(36).toUpperCase()}`;
 
   try {
-    // ── Option A: SendGrid ─────────────────────────────────────────────────
-    if (process.env.SENDGRID_API_KEY) {
-      const sgMail = await import('@sendgrid/mail');
-      sgMail.default.setApiKey(process.env.SENDGRID_API_KEY);
+    // ── Email via Resend (no package needed — plain fetch) ─────────────────
+    if (process.env.RESEND_API_KEY) {
+      const from = process.env.FROM_EMAIL || 'hello@arthavex.com';
+      const to = process.env.INTERNAL_NOTIFICATION_EMAIL || 'team@arthavex.com';
 
       const internalHtml = `
         <h2>New ${sanitized.type === 'contact' ? 'Contact' : 'Consultation'} Request — ${ticketId}</h2>
@@ -86,23 +86,20 @@ export default async function handler(
         <p>We've received your ${sanitized.type === 'contact' ? 'message' : 'consultation request'} (Ref: <b>${ticketId}</b>).</p>
         <p>Our team will respond within <b>2 business hours</b>.</p>
         <p>In the meantime, you can <a href="https://calendly.com/arthavex">schedule directly on our calendar</a>.</p>
-        <br>
-        <p>— The ARTHAVEX Team</p>
+        <br><p>— The ARTHAVEX Team</p>
         <p>hello@arthavex.com | arthavex.com</p>
       `;
 
       await Promise.all([
-        sgMail.default.send({
-          to: process.env.INTERNAL_NOTIFICATION_EMAIL || 'team@arthavex.com',
-          from: process.env.FROM_EMAIL || 'hello@arthavex.com',
-          subject: `[${ticketId}] New ${sanitized.type} from ${sanitized.name} @ ${sanitized.company}`,
-          html: internalHtml,
+        fetch('https://api.resend.com/emails', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ from, to, subject: `[${ticketId}] New ${sanitized.type} from ${sanitized.name} @ ${sanitized.company}`, html: internalHtml }),
         }),
-        sgMail.default.send({
-          to: sanitized.email,
-          from: process.env.FROM_EMAIL || 'hello@arthavex.com',
-          subject: `We received your request (${ticketId}) — ARTHAVEX Systems`,
-          html: confirmationHtml,
+        fetch('https://api.resend.com/emails', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ from, to: sanitized.email, subject: `We received your request (${ticketId}) — ARTHAVEX Systems`, html: confirmationHtml }),
         }),
       ]);
     }
