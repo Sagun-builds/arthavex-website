@@ -1,0 +1,82 @@
+{
+  "testimonials": [
+    {
+      "id": "sarah-mitchell",
+      "quote": "ARTHAVEX replaced our internal accounting team while cutting costs by 65%. The month-end close now takes 5 days instead of 3 weeks. I genuinely wish we had done this 3 years earlier.",
+      "author": "Sarah Mitchell",
+      "title": "CFO",
+      "company": "CloudScale SaaS",
+      "industry": "B2B SaaS",
+      "service": "Finance & Accounting",
+      "photo": "/images/testimonial-photos/sarah-mitchell.jpg",
+      "initials": "SM",
+      "avatarColor": "#06B6D4",
+      "featured": true
+    },
+    {
+      "id": "james-park",
+      "quote": "We scaled from 3 to 22 engineers in 6 weeks without a single bad hire. The quality of their pre-vetted talent is indistinguishable from our in-house team — except the cost line looks completely different.",
+      "author": "James Park",
+      "title": "CTO",
+      "company": "FinTech Ventures Ltd",
+      "industry": "Financial Services",
+      "service": "IT Delivery Centers",
+      "photo": "/images/testimonial-photos/james-park.jpg",
+      "initials": "JP",
+      "avatarColor": "#10B981",
+      "featured": true
+    },
+    {
+      "id": "emma-thornton",
+      "quote": "Timezone was our biggest concern. Nepal's UTC+5:45 means my London team gets answers before 9am every day. Real-time collaboration, not async delays. That was the game-changer.",
+      "author": "Emma Thornton",
+      "title": "COO",
+      "company": "GrowthOps UK",
+      "industry": "Business Services",
+      "service": "BPO / Back-Office",
+      "photo": "/images/testimonial-photos/emma-thornton.jpg",
+      "initials": "ET",
+      "avatarColor": "#F59E0B",
+      "featured": true
+    },
+    {
+      "id": "michael-chen",
+      "quote": "Our legal team was skeptical about data security. ARTHAVEX's SOC2 compliance and GDPR documentation satisfied every concern within a week. Onboarded 15 BPO agents the following month.",
+      "author": "Michael Chen",
+      "title": "VP Operations",
+      "company": "Pacific Commerce Group",
+      "industry": "Retail & E-commerce",
+      "service": "BPO / Back-Office",
+      "photo": "/images/testimonial-photos/michael-chen.jpg",
+      "initials": "MC",
+      "avatarColor": "#06B6D4",
+      "featured": true
+    },
+    {
+      "id": "rachel-banks",
+      "quote": "The HR outsourcing team handles payroll for 800 employees across three countries. Zero errors in 18 months. Our in-house HR team went from 70% admin to 70% strategy. Transformational.",
+      "author": "Rachel Banks",
+      "title": "Chief People Officer",
+      "company": "Pacific Commerce Group",
+      "industry": "Retail",
+      "service": "HR Outsourcing",
+      "photo": "/images/testimonial-photos/rachel-banks.jpg",
+      "initials": "RB",
+      "avatarColor": "#8B5CF6",
+      "featured": false
+    },
+    {
+      "id": "david-osei",
+      "quote": "We ran a 90-day pilot with 5 developers. The output quality was so strong we expanded to 18 by month four. ARTHAVEX's vetting process is genuinely rigorous — these aren't generic outsourced developers.",
+      "author": "David Osei",
+      "title": "VP Engineering",
+      "company": "DataFlow Analytics",
+      "industry": "Data & Analytics SaaS",
+      "service": "IT Delivery Centers",
+      "photo": "/images/testimonial-photos/david-osei.jpg",
+      "initials": "DO",
+      "avatarColor": "#EC4899",
+      "featured": false
+    }
+  ]
+}

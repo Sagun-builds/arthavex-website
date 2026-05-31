@@ -1,0 +1,86 @@
+{
+  "metrics": [
+    {
+      "id": "professionals",
+      "value": "100+",
+      "numericValue": 100,
+      "label": "Skilled Professionals",
+      "sublabel": "Pre-vetted & certified",
+      "icon": "users",
+      "color": "primary"
+    },
+    {
+      "id": "accuracy",
+      "value": "99.8%",
+      "numericValue": 99.8,
+      "label": "Accuracy Rate",
+      "sublabel": "Across all service lines",
+      "icon": "checkmark",
+      "color": "success"
+    },
+    {
+      "id": "month-end",
+      "value": "5 Days",
+      "numericValue": 5,
+      "label": "Month-End Close",
+      "sublabel": "vs. industry avg 10 days",
+      "icon": "calendar",
+      "color": "primary"
+    },
+    {
+      "id": "coverage",
+      "value": "24/7",
+      "numericValue": 24,
+      "label": "Global Coverage",
+      "sublabel": "Follow-the-sun delivery",
+      "icon": "globe",
+      "color": "warning"
+    },
+    {
+      "id": "savings",
+      "value": "60-70%",
+      "numericValue": 65,
+      "label": "Cost Savings",
+      "sublabel": "vs. Western fully-loaded cost",
+      "icon": "piggy",
+      "color": "success"
+    },
+    {
+      "id": "clients",
+      "value": "50+",
+      "numericValue": 50,
+      "label": "Enterprise Clients",
+      "sublabel": "Across US, UK, AU, SG, CA",
+      "icon": "building",
+      "color": "primary"
+    },
+    {
+      "id": "retention",
+      "value": "99.8%",
+      "numericValue": 99.8,
+      "label": "Client Retention",
+      "sublabel": "After 12-month mark",
+      "icon": "heart",
+      "color": "danger"
+    },
+    {
+      "id": "onboarding",
+      "value": "14 Days",
+      "numericValue": 14,
+      "label": "Avg Onboarding",
+      "sublabel": "Contract to first delivery",
+      "icon": "rocket",
+      "color": "primary"
+    }
+  ],
+  "keyStats": {
+    "costSavingsRange": "60-70%",
+    "professionalCount": "100+",
+    "monthEndCloseDays": 5,
+    "clientCount": "50+",
+    "accuracyRate": "99.8%",
+    "retentionRate": "99.8%",
+    "onboardingDays": 14,
+    "marketPresences": 5
+  }
+}

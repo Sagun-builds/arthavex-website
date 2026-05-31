@@ -1,0 +1,124 @@
+{
+  "services": [
+    {
+      "id": "it-delivery",
+      "category": "Technology",
+      "name": "IT Delivery Centers",
+      "shortDesc": "Full-stack engineering teams — React, Node.js, Python, Java, .NET, cloud-native. Onboarded in 2 weeks.",
+      "fullDesc": "Build enterprise-grade software development teams at 65% lower cost. Our IT Delivery Centers provide end-to-end engineering capability: frontend, backend, DevOps, QA, and cloud architecture — all pre-vetted, English-proficient, and ready to integrate with your existing tools and processes within 14 days.",
+      "capabilities": [
+        "Full-Stack Development",
+        "Mobile (iOS & Android)",
+        "QA & Test Automation",
+        "DevOps & CI/CD",
+        "Cloud Migration (AWS/Azure/GCP)",
+        "24/7 Production Support",
+        "Architecture & Tech Consulting",
+        "API Integration"
+      ],
+      "technologies": [
+        "React", "Next.js", "Node.js", "Python", "Java", ".NET", "Go",
+        "AWS", "Azure", "GCP", "Docker", "Kubernetes", "PostgreSQL", "MongoDB"
+      ],
+      "teamSize": "2–50+ engineers",
+      "savings": "65%",
+      "cta": "Build Your Tech Team",
+      "metrics": {
+        "accuracy": "99.8%",
+        "coverage": "24/7",
+        "avgResponseTime": "< 2 hrs",
+        "onboarding": "14 days"
+      }
+    },
+    {
+      "id": "finance",
+      "category": "Finance & Accounting",
+      "name": "Finance & Accounting",
+      "shortDesc": "Month-end close in 5 days. AP/AR automation, FP&A support, IFRS/GAAP compliance — at 62% lower cost.",
+      "fullDesc": "Offload your entire finance function or specific sub-processes to ARTHAVEX's certified accounting professionals. From day-to-day bookkeeping to CFO-level FP&A analysis, our teams work within your ERP, maintain your compliance standards, and deliver month-end close in 5 business days — guaranteed.",
+      "capabilities": [
+        "Accounts Payable / Receivable",
+        "Month-End & Year-End Close",
+        "FP&A & Budgeting",
+        "Tax Filing & Compliance",
+        "Payroll Processing",
+        "Audit Readiness",
+        "Financial Reporting",
+        "Treasury & Cash Management"
+      ],
+      "technologies": [
+        "QuickBooks", "Xero", "NetSuite", "SAP", "Oracle Financials",
+        "Microsoft Dynamics", "Sage", "Excel / Power BI", "Tableau"
+      ],
+      "teamSize": "2–20+ accountants",
+      "savings": "62%",
+      "cta": "Outsource Finance",
+      "metrics": {
+        "accuracy": "99.9%",
+        "monthEndClose": "5 days",
+        "coverage": "Business hours + ext.",
+        "certifications": "CPA, ACCA, CIMA"
+      }
+    },
+    {
+      "id": "hr",
+      "category": "Human Resources",
+      "name": "HR Outsourcing",
+      "shortDesc": "Talent acquisition, payroll processing, onboarding, and benefits administration — streamlined globally.",
+      "fullDesc": "Your ARTHAVEX HR team becomes an extension of your people function — handling the operational work so your in-house HR team can focus on culture, strategy, and leadership development. From job posting to payslip, we manage the full employee lifecycle with accuracy and compliance across multiple jurisdictions.",
+      "capabilities": [
+        "Talent Acquisition & Screening",
+        "Payroll Processing",
+        "Employee Onboarding",
+        "Benefits Administration",
+        "HR Compliance & Reporting",
+        "Performance Management Support",
+        "Offboarding & Documentation",
+        "HR Analytics & Dashboards"
+      ],
+      "technologies": [
+        "Workday", "BambooHR", "ADP", "Rippling", "Greenhouse",
+        "Lever", "Gusto", "Zenefits", "SAP SuccessFactors"
+      ],
+      "teamSize": "2–15+ HR specialists",
+      "savings": "58%",
+      "cta": "Simplify HR",
+      "metrics": {
+        "accuracy": "100%",
+        "payrollOnTime": "99.7%",
+        "coverage": "Multi-jurisdiction",
+        "turnaround": "48 hrs avg"
+      }
+    },
+    {
+      "id": "bpo",
+      "category": "Business Process Outsourcing",
+      "name": "BPO / Back-Office",
+      "shortDesc": "Customer support, data entry, document processing, and operations management at enterprise scale.",
+      "fullDesc": "Scale your operational capacity without scaling your headcount. ARTHAVEX BPO teams handle high-volume, process-dependent functions with Six Sigma-inspired quality controls, dedicated QA monitoring, and measurable SLA compliance. From Level 1 customer support to complex document processing, we operate as a seamless extension of your operations team.",
+      "capabilities": [
+        "Customer Support (L1/L2)",
+        "Data Entry & Validation",
+        "Document Processing",
+        "Order Management",
+        "Compliance & KYC Processing",
+        "Quality Assurance",
+        "Reporting & Analytics",
+        "Process Automation Readiness"
+      ],
+      "technologies": [
+        "Zendesk", "Freshdesk", "Salesforce Service Cloud", "Intercom",
+        "Jira", "Monday.com", "Asana", "Microsoft 365", "Google Workspace"
+      ],
+      "teamSize": "5–100+ agents",
+      "savings": "70%",
+      "cta": "Optimize Operations",
+      "metrics": {
+        "accuracy": "99.5%",
+        "csat": "94%+",
+        "coverage": "24/7 or business hours",
+        "responseTime": "< 45 min avg"
+      }
+    }
+  ]
+}
